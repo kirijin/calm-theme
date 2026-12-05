@@ -69,6 +69,8 @@ cursors/  Calm-Cursors — Breeze geometry recolored to the calm palette;
           SVG sources + compiled set, Breeze drop-shadow stripped.
 kitty/    calm-night.conf — eye-comfort terminal theme (Nord family,
           WCAG safety net).
+konsole/  CalmNight.colorscheme — terminal scheme, kitty ramp
+          byte-identical, opaque for floor guarantees.
 kate/     CalmNight — Kate/KWrite 26 (KSyntaxHighlighting) theme +
           multi-language samples + rendered previews.
 tools/    wcag_contrast_solver.py — palette/theme WCAG verifier.
@@ -85,6 +87,8 @@ plasma/  -> ~/.local/share/plasma/desktoptheme/calm
 cursors/ -> ~/.icons/Calm-Cursors
             (System Settings > Cursors; kcminputrc cursor theme)
 kitty/   -> add:  include calm-night.conf   (kitty.conf)
+konsole/ -> ~/.local/share/konsole/CalmNight.colorscheme
+            (Profile > Appearance > Color scheme)
 kate/    -> ~/.local/share/org.kde.syntax-highlighting/themes/CalmNight.theme
             (Kate/KWrite Settings > Fonts & Colors > Color Scheme)
 ```
@@ -125,5 +129,5 @@ Derived from upstream artwork, so licensing is per-component:
 - `plasma/` + `cursors/` — LGPL-2.0-or-later (Future-dark widget geometry
   and Breeze cursor geometry, recolored; upstream links in the component
   READMEs)
-- `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/` — MIT
-  (SPDX headers kept where applicable, e.g. the theme metadata)
+- `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/` —
+  MIT (SPDX headers kept where applicable, e.g. the theme metadata)

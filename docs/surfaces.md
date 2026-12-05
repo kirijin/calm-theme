@@ -13,6 +13,9 @@ kitty              done     calm-night.conf include (Nord family + WCAG
                             safety net); selection keeps stock Nord
                             #FFFACD — the one surface with an upstream
                             holdover, documented in kitty/README.md
+konsole            done     CalmNight.colorscheme — kitty ramp
+                            byte-identical, opaque; ramp colors exempt
+                            from editor floors by family rule
 kate / kwrite      done     CalmNight, 6-language rendered proof
 calmwall           satellite own repo, linked in README/calmwall.md
 zathura            not done zathurarc has no palette entries; it uses
