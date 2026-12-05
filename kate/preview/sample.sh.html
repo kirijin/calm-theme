@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<title>sample.sh</title>
+<meta name="generator" content="KF5::SyntaxHighlighting - Definition (Bash) - Theme (CalmNight)"/>
+</head><body style="background-color:#2e3440;color:#d8dee9"><pre>
+<span style="color:#929cac;font-style:italic;">#!/usr/bin/env bash</span>
+<span style="color:#929cac;font-style:italic;"># shellcheck disable=SC2034</span>
+<span style="color:#90b7c2;">readonly</span> <span style="color:#9db3cc;">VERSION</span><span style="color:#a9b4c4;">=</span><span style="color:#8ca379;">&quot;1.0.0&quot;</span>            <span style="color:#929cac;font-style:italic;"># Variable, String roles</span>
+<span style="color:#d2949a;font-weight:bold;">if</span> <span style="color:#d2949a;font-weight:bold;">[[</span> <span style="color:#a9c29a;">-n</span> <span style="color:#8ca379;">&quot;</span><span style="color:#9db3cc;">${</span><span style="color:#9db3cc;">DEBUG</span><span style="color:#a9b4c4;">:-</span><span style="color:#9db3cc;">}</span><span style="color:#8ca379;">&quot;</span> <span style="color:#d2949a;font-weight:bold;">]]</span><span style="color:#d2949a;font-weight:bold;">;</span> <span style="color:#d2949a;font-weight:bold;">then</span>      <span style="color:#929cac;font-style:italic;"># ControlFlow, Variable</span>
+  <span style="color:#90b7c2;">echo</span> <span style="color:#8ca379;">&quot;debug on&quot;</span>                   <span style="color:#929cac;font-style:italic;"># BuiltIn echo, String</span>
+<span style="color:#d2949a;font-weight:bold;">else</span>
+  <span style="color:#90b7c2;">exit</span> 1                            <span style="color:#929cac;font-style:italic;"># BuiltIn exit, DecVal</span>
+<span style="color:#d2949a;font-weight:bold;">fi</span>
+</pre></body></html>

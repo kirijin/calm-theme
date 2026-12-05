@@ -1,0 +1,18 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "",
+                "Name": "Hermes Agent"
+            }
+        ],
+        "Category": "",
+        "Description": "Calm — Future-dark geometry and widget art, with Calm Night accent corrections (accent #7DA2AD, Calm semantic colors). Follows the active color scheme via ColorScheme classes; pairs with Calm Night / Calm Day schemes.",
+        "Id": "calm",
+        "License": "LGPL-2.0-or-later",
+        "Name": "Calm",
+        "Name[ru]": "Спокойный",
+        "Version": "1.1.0"
+    },
+    "X-Plasma-API": "5.0"
+}

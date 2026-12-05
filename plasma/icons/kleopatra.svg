@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   sodipodi:docname="kleopatra.svgz"
+   inkscape:version="1.1.1 (3bf5ae0d25, 2021-09-20, custom)"
+   version="1.1"
+   id="svg4166"
+   viewBox="0 0 22 22"
+   height="22"
+   width="22"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <defs
+     id="defs1">
+    <style
+       id="current-color-scheme"
+       type="text/css">
+      .ColorScheme-Text {
+        color:#31363b;
+      }
+      </style>
+  </defs>
+  <defs
+     id="defs4168" />
+  <sodipodi:namedview
+     inkscape:document-rotation="0"
+     inkscape:snap-grids="false"
+     inkscape:window-maximized="1"
+     inkscape:window-y="40"
+     inkscape:window-x="0"
+     inkscape:window-height="936"
+     inkscape:window-width="1920"
+     inkscape:snap-midpoints="true"
+     inkscape:snap-smooth-nodes="true"
+     inkscape:object-nodes="true"
+     inkscape:snap-intersection-paths="true"
+     inkscape:object-paths="true"
+     units="px"
+     showgrid="true"
+     inkscape:current-layer="layer1"
+     inkscape:document-units="px"
+     inkscape:cy="5.6562496"
+     inkscape:cx="1.5937499"
+     inkscape:zoom="16.000001"
+     inkscape:pageshadow="2"
+     inkscape:pageopacity="0"
+     borderopacity="1.0"
+     bordercolor="#666666"
+     pagecolor="#c8c8c8"
+     id="base"
+     inkscape:pagecheckerboard="0"
+     inkscape:snap-bbox="true"
+     inkscape:bbox-nodes="true"
+     inkscape:snap-bbox-edge-midpoints="true"
+     inkscape:snap-nodes="false">
+    <inkscape:grid
+       spacingy="0.5"
+       spacingx="0.5"
+       id="grid4714"
+       type="xygrid" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata4171">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     transform="translate(0,-1030.3622)"
+     id="layer1"
+     inkscape:groupmode="layer"
+     inkscape:label="Layer 1">
+    <g
+       id="kleopatra">
+      <rect
+         style="fill:none;fill-opacity:1;stroke:none;stroke-width:1;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:4;stroke-dasharray:none;stroke-opacity:1"
+         id="rect4764"
+         width="22"
+         height="22"
+         x="0"
+         y="1030.3622" />
+      <path
+         id="path828"
+         d="M 11.005823,1035.8622 C 5.70669,1035.8622 2,1040.058 2,1041.3594 c 0,1.3012 3.693588,5.5028 9.005823,5.5028 5.377714,0 8.994177,-4.2016 8.994177,-5.5028 0,-1.3014 -3.62958,-5.4972 -8.994177,-5.4972 z m 0,1.2441 c 4.159348,0 7.473071,3.5104 7.473071,4.2531 0,0.8886 -3.313723,4.2586 -7.473071,4.2586 -4.179046,0 -7.486172,-3.37 -7.486172,-4.2586 0,-0.7427 3.307126,-4.2531 7.486172,-4.2531 z m 0,0.8507 c -1.965052,0 -3.536383,1.5044 -3.52984,3.4024 0.0131,1.8535 1.564788,3.408 3.52984,3.408 1.951935,0 3.516739,-1.5545 3.516739,-3.408 0,-1.898 -1.564804,-3.4024 -3.516739,-3.4024 z m -0.0058,2.3035 c 0.628858,0 1.139738,0.4958 1.139738,1.0989 0,0.603 -0.51088,1.0974 -1.139738,1.0974 -0.628858,0 -1.139738,-0.4944 -1.139737,-1.0974 0,-0.6031 0.510879,-1.0989 1.139737,-1.0989 z"
+         style="fill:#00c19f;fill-opacity:1;stroke-width:0.733662" />
+    </g>
+  </g>
+</svg>

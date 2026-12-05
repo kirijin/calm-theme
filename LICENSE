@@ -1,0 +1,24 @@
+# Calm theme family — licensing
+
+This repository mixes upstream-derived artwork and original work, so
+there is no single license. Per directory:
+
+- `plasma/` — desktop theme "calm". Widget/dialog/icon artwork is derived
+  from the Future-dark theme (kde-look, by Azure; widget geometry and
+  fallback icon set), recolored/adjusted for the calm palette. Future-dark
+  is distributed under LGPL-2.0-or-later. The calm-specific additions
+  (colors file, metadata, accent corrections) are licensed under the same
+  terms so the theme stays distributable as one unit.
+- `cursors/` — cursor artwork derived from KDE Breeze cursors
+  (LGPL-2.0-or-later), recolored via the per-name palette pair map in
+  `cursors/reference/breeze-dark-palette.txt`. Distributed under
+  LGPL-2.0-or-later.
+- `kate/`, `tools/`, `docs/`, `kitty/` — original work, MIT.
+  The theme metadata carries its SPDX header.
+
+Full license texts:
+
+- GNUs Lesser General Public License v2.1 or later:
+  https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html
+  (LGPL-2.0-or-later is the SPDX expression for "LGPL 2.0 or any later")
+- MIT: https://opensource.org/license/mit

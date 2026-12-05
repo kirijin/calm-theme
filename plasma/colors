@@ -1,0 +1,16 @@
+[General]
+Name=Calm
+
+[Colors:Window]
+BackgroundAlternate=41,46,57
+BackgroundNormal=46,52,64
+DecorationFocus=125,162,173
+DecorationHover=125,162,173
+ForegroundActive=125,162,173
+ForegroundInactive=146,157,175
+ForegroundLink=133,160,186
+ForegroundNegative=200,125,133
+ForegroundNeutral=199,134,115
+ForegroundNormal=216,222,233
+ForegroundPositive=140,163,121
+ForegroundVisited=116,135,164

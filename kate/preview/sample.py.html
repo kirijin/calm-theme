@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<title>sample.py</title>
+<meta name="generator" content="KF5::SyntaxHighlighting - Definition (Python) - Theme (CalmNight)"/>
+</head><body style="background-color:#2e3440;color:#d8dee9"><pre>
+<span style="color:#929cac;font-style:italic;">#!/usr/bin/env python3</span>
+<span style="color:#929cac;font-style:italic;">&quot;&quot;&quot;CalmNight demo module.</span>
+
+<span style="color:#929cac;font-style:italic;">A docstring: Documentation role.  @param x - CommentVar token.</span>
+<span style="color:#929cac;font-style:italic;">&quot;&quot;&quot;</span>
+<span style="color:#a9c29a;">from</span> __future__ <span style="color:#a9c29a;">import</span> annotations  <span style="color:#929cac;font-style:italic;"># Import role</span>
+
+<span style="color:#a9c29a;">import</span> os <span style="color:#a9c29a;">as</span> _os                    <span style="color:#929cac;font-style:italic;"># Import role</span>
+
+<span style="color:#d2949a;font-weight:bold;">class</span> WeatherService:               <span style="color:#929cac;font-style:italic;"># DataType role</span>
+    <span style="color:#929cac;font-style:italic;">&quot;&quot;&quot;Fetch forecast data.&quot;&quot;&quot;</span>
+
+    RATE_LIMIT <span style="color:#a9b4c4;">=</span> <span style="color:#ca8d7b;">120</span>                <span style="color:#929cac;font-style:italic;"># Constant role</span>
+
+    <span style="color:#d2949a;font-weight:bold;">def</span> <span style="color:#87aab4;">__init__</span>(<span style="color:#9db3cc;">self</span>, city: <span style="color:#90b7c2;">str</span>, ttl: <span style="color:#90b7c2;">int</span> <span style="color:#a9b4c4;">=</span> <span style="color:#ca8d7b;">60</span>) <span style="color:#a9b4c4;">-&gt;</span> <span style="color:#9db3cc;">None</span>:  <span style="color:#929cac;font-style:italic;"># Function, DataType, DecVal</span>
+        <span style="color:#9db3cc;">self</span>.city <span style="color:#a9b4c4;">=</span> city            <span style="color:#929cac;font-style:italic;"># Variable role</span>
+        <span style="color:#9db3cc;">self</span>._ttl <span style="color:#a9b4c4;">=</span> ttl
+
+    <span style="color:#9db3cc;">@property</span>                       <span style="color:#929cac;font-style:italic;"># Annotation role</span>
+    <span style="color:#d2949a;font-weight:bold;">def</span> key(<span style="color:#9db3cc;">self</span>) <span style="color:#a9b4c4;">-&gt;</span> <span style="color:#90b7c2;">str</span>:
+        <span style="color:#d2949a;font-weight:bold;">return</span> <span style="color:#a9c29a;">f&quot;</span><span style="color:#e37e89;">{</span><span style="color:#9db3cc;">self</span><span style="color:#e37e89;">.</span>city<span style="color:#e37e89;">}</span><span style="color:#a9c29a;">:</span><span style="color:#e37e89;">{</span><span style="color:#9db3cc;">self</span><span style="color:#e37e89;">.</span>_ttl<span style="color:#e37e89;">}</span><span style="color:#a9c29a;">&quot;</span>   <span style="color:#929cac;font-style:italic;"># SpecialString role</span>
+
+    <span style="color:#d2949a;font-weight:bold;">def</span> notify(<span style="color:#9db3cc;">self</span>, count: <span style="color:#90b7c2;">int</span>) <span style="color:#a9b4c4;">-&gt;</span> <span style="color:#90b7c2;">bool</span>:   <span style="color:#929cac;font-style:italic;"># Function, DataType (bool)</span>
+        <span style="color:#d2949a;font-weight:bold;">if</span> count <span style="color:#a9b4c4;">&gt;</span> <span style="color:#9db3cc;">self</span>.RATE_LIMIT:         <span style="color:#929cac;font-style:italic;"># ControlFlow, Operator</span>
+            <span style="color:#d2949a;font-weight:bold;">raise</span> <span style="color:#8c9db4;">ValueError</span>(<span style="color:#8ca379;">&quot;rate exceeded&quot;</span>)   <span style="color:#929cac;font-style:italic;"># Keyword(raise), Function, String</span>
+        <span style="color:#d2949a;font-weight:bold;">return</span> <span style="color:#9db3cc;">True</span>                 <span style="color:#929cac;font-style:italic;"># Keyword(return), Constant(True)</span>
+
+<span style="color:#929cac;font-style:italic;"># trailing comment - Comment role</span>
+BASE <span style="color:#a9b4c4;">=</span> <span style="color:#ca8d7b;">0xFF</span> <span style="color:#a9b4c4;">+</span> <span style="color:#ca8d7b;">3.5e2</span>                 <span style="color:#929cac;font-style:italic;"># BaseN, Float, Operator</span>
+</pre></body></html>

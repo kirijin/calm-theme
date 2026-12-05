@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html><head>
+<meta http-equiv="Content-Type" content="text/html; charset=UTF-8"/>
+<title>sample.cpp</title>
+<meta name="generator" content="KF5::SyntaxHighlighting - Definition (C++) - Theme (CalmNight)"/>
+</head><body style="background-color:#2e3440;color:#d8dee9"><pre>
+<span style="color:#929cac;font-style:italic;">// </span><span style="color:#a9c29a;font-style:italic;">SPDX-License-Identifier:</span><span style="color:#a9c29a;font-style:italic;"> </span><span style="color:#a9c29a;font-style:italic;">MIT</span>
+<span style="color:#929cac;font-style:italic;">/**</span>
+<span style="color:#929cac;font-style:italic;"> * </span><span style="color:#a9c29a;font-weight:bold;font-style:italic;">@file</span><span style="color:#929cac;font-style:italic;"> </span><span style="color:#929daf;font-weight:bold;">demo.cpp</span><span style="color:#929cac;font-style:italic;"> - Documentation / CommentVar roles</span>
+<span style="color:#929cac;font-style:italic;"> */</span>
+<span style="color:#8c9db4;">#include </span><span style="color:#a9c29a;">&lt;vector&gt;</span><span style="color:#8c9db4;">     </span><span style="color:#929cac;font-style:italic;">// Preprocessor role</span>
+<span style="color:#8c9db4;">#include </span><span style="color:#a9c29a;">&lt;string&gt;</span>
+
+<span style="color:#d2949a;font-weight:bold;">namespace</span> calm <span style="color:#a9b4c4;">{</span>
+
+<span style="color:#d2949a;font-weight:bold;">template</span> <span style="color:#a9b4c4;">&lt;</span><span style="color:#d2949a;font-weight:bold;">typename</span> T<span style="color:#a9b4c4;">&gt;</span>
+<span style="color:#d2949a;font-weight:bold;">class</span> Buffer <span style="color:#a9b4c4;">{</span>                       <span style="color:#929cac;font-style:italic;">// DataType role</span>
+<span style="color:#d2949a;font-weight:bold;">public</span><span style="color:#a9b4c4;">:</span>
+    <span style="color:#d2949a;font-weight:bold;">explicit</span> Buffer<span style="color:#a9b4c4;">(</span><span style="color:#90b7c2;">std::size_t</span><span style="color:#a9b4c4;"> </span>n<span style="color:#a9b4c4;">)</span> <span style="color:#a9b4c4;">:</span> <span style="color:#9db3cc;">items_</span><span style="color:#a9b4c4;">(</span>n<span style="color:#a9b4c4;">)</span> <span style="color:#a9b4c4;">{}</span>   <span style="color:#929cac;font-style:italic;">// Function, DataType, Variable</span>
+
+    <span style="color:#8c9db4;">void</span> push<span style="color:#a9b4c4;">(</span>T item<span style="color:#a9b4c4;">)</span> <span style="color:#a9b4c4;">{</span>              <span style="color:#929cac;font-style:italic;">// Function, Variable</span>
+        <span style="color:#9db3cc;">items_</span><span style="color:#a9b4c4;">.</span>emplace_back<span style="color:#a9b4c4;">(</span>item<span style="color:#a9b4c4;">)</span><span style="color:#a9b4c4;">;</span>   <span style="color:#929cac;font-style:italic;">// Operator role</span>
+    <span style="color:#a9b4c4;">}</span>
+
+<span style="color:#d2949a;font-weight:bold;">private</span><span style="color:#a9b4c4;">:</span>
+    <span style="color:#90b7c2;">std::vector</span><span style="color:#a9b4c4;">&lt;</span>T<span style="color:#a9b4c4;">&gt;</span> <span style="color:#9db3cc;">items_</span><span style="color:#a9b4c4;">;</span>           <span style="color:#929cac;font-style:italic;">// DataType, Variable</span>
+<span style="color:#a9b4c4;">}</span><span style="color:#a9b4c4;">;</span>
+
+<span style="color:#a9b4c4;">}</span> <span style="color:#929cac;font-style:italic;">// namespace calm</span>
+
+<span style="color:#8c9db4;">int</span> main<span style="color:#a9b4c4;">(</span><span style="color:#8c9db4;">int</span> argc<span style="color:#a9b4c4;">,</span> <span style="color:#8c9db4;">char</span><span style="color:#a9b4c4;">**</span> argv<span style="color:#a9b4c4;">)</span> <span style="color:#a9b4c4;">{</span>    <span style="color:#929cac;font-style:italic;">// DataType(int), Function, Variable</span>
+    <span style="color:#d2949a;font-weight:bold;">auto</span> buf <span style="color:#a9b4c4;">=</span> <span style="color:#d2949a;font-weight:bold;">new</span> Buffer<span style="color:#a9b4c4;">&lt;</span><span style="color:#8c9db4;">double</span><span style="color:#a9b4c4;">&gt;(</span><span style="color:#ca8d7b;">16</span><span style="color:#a9b4c4;">)</span><span style="color:#a9b4c4;">;</span>   <span style="color:#929cac;font-style:italic;">// Keyword(auto,new), DataType, Float</span>
+    buf<span style="color:#a9b4c4;">-&gt;</span>push<span style="color:#a9b4c4;">(</span><span style="color:#ca8d7b;">3.14159</span><span style="color:#a9b4c4;">)</span><span style="color:#a9b4c4;">;</span>              <span style="color:#929cac;font-style:italic;">// Function call, Float</span>
+    <span style="color:#d2949a;font-weight:bold;">return</span> <span style="color:#ca8d7b;">0</span><span style="color:#a9b4c4;">;</span>                        <span style="color:#929cac;font-style:italic;">// Keyword(return), DecVal</span>
+<span style="color:#a9b4c4;">}</span>
+</pre></body></html>

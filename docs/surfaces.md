@@ -1,0 +1,31 @@
+# Surface status map
+
+What is themed, what is not, and why — an honest inventory.
+
+```
+surface            status   notes
+plasma (widgets)   done     Future-dark base, calm colors, v1.1.0
+cursors            done     Breeze geometry, calm palette, SVG sources
+kitty              done     calm-night.conf include (Nord family + WCAG
+                            safety net); selection keeps stock Nord
+                            #FFFACD — the one surface with an upstream
+                            holdover, documented in kitty/README.md
+kate / kwrite      done     CalmNight, 6-language rendered proof
+calmwall           satellite own repo, linked in README/calmwall.md
+zathura            not done zathurarc has no palette entries; it uses
+                            system defaults today. If it joins the
+                            family, it enters through docs/palette.md.
+gnome editors      not done gtk surfaces untouched (incl. gnome-text-
+                            editor); same rule.
+```
+
+## Cross-surface consistency rules (the audit checklist)
+
+1. bg/fg bytes agree everywhere (spot: kitty.conf vs plasma colors vs
+   CalmNight.theme = #2E3440 / #D8DEE9)
+2. accent semantics agree (rose = negative/control, sage = positive/
+   strings, teal = focus/functions)
+3. no surface ships a color that fails its floor — run
+   tools/wcag_contrast_solver.py on any new editor theme
+4. a new surface counts as done only with its regression probe named
+   (contrast ratio set, pixel-diff count, screenshot metric)
