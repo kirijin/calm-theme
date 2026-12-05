@@ -4,6 +4,9 @@ What is themed, what is not, and why — an honest inventory.
 
 ```
 surface            status   notes
+color-schemes      done     Calm Night + Calm Day — the origin of the
+                            family (2026-12-05); two-pole spec in
+                            palette.md
 plasma (widgets)   done     Future-dark base, calm colors, v1.1.0
 cursors            done     Breeze geometry, calm palette, SVG sources
 kitty              done     calm-night.conf include (Nord family + WCAG
@@ -19,10 +22,14 @@ gnome editors      not done gtk surfaces untouched (incl. gnome-text-
                             editor); same rule.
 ```
 
+Dark surfaces (kitty, editor, cursors) consume the night pole; the day
+pole governs desktop chrome under Calm Day. The panel stays dark under
+both by design (plasma.md).
+
 ## Cross-surface consistency rules (the audit checklist)
 
-1. bg/fg bytes agree everywhere (spot: kitty.conf vs plasma colors vs
-   CalmNight.theme = #2E3440 / #D8DEE9)
+1. seed bytes agree with color-schemes/*.colors (spot: kitty.conf vs
+   plasma colors vs CalmNight.theme vs scheme files = #2E3440 / #D8DEE9)
 2. accent semantics agree (rose = negative/control, sage = positive/
    strings, teal = focus/functions)
 3. no surface ships a color that fails its floor — run
