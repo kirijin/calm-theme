@@ -101,6 +101,23 @@ regression. Start at `color-schemes/` (the origin), then
 `docs/theory.md` (the psychology the palette is grounded on) and
 `docs/palette.md`.
 
+## Research credits
+
+The palette is grounded in published colour psychology (verified
+against the published abstracts; full citations in `docs/theory.md`):
+
+- Wilms & Oberfeld (2018), *Psychological Research* — saturated and
+  bright colors raise arousal; blue-green hues sit at the calm end
+- Song et al. (2025), *BMC Psychology* — saturation is the strongest
+  emotional lever, especially for non-expert viewers
+- Xu et al. (2026), *Color Research & Application* — low-saturation
+  blue-grey backgrounds improve working-memory performance
+
+Readability floors come from the WCAG 2.x contrast standard (AA/AAA).
+Palette saturation analysis builds on the Nord kitty theme's 34%
+saturation research. Related work: the walltz wallpaper pipeline, which
+applies the same theory to images.
+
 ## License
 
 Derived from upstream artwork, so licensing is per-component:
