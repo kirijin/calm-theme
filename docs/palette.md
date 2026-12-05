@@ -49,9 +49,14 @@ alt       #292E39   BackgroundAlternate (41,46,57)       icon border, subtle
 
 ## Research basis (why calm, why these numbers)
 
-- Wilms & Oberfeld 2018 (J. Exp. Psych.): low saturation -> low arousal;
-  blue < green < red (hue order preserved in both poles)
-- Zhang et al. 2026: low-saturation surfaces aid concentration
+Full citations, verified abstracts and the finding->decision map:
+`theory.md`. In brief:
+
+- Wilms & Oberfeld 2018 (Psychological Research): low saturation ->
+  low arousal; blue < green < red (hue order preserved in both poles)
+- Zhang* -> Xu et al. 2026: low-saturation backgrounds improve working
+  memory (blue-grey family; red/purple increase cognitive load)
+- Song et al. 2025: saturation is the strongest lever for non-art users
 - kitty analysis: Nord-family saturation ~34% beats 60-75% rivals
 - All night surfaces S <= 41 (HSLuv); day paper sits at single-digit
   saturation; bg never pure black / pure white (halation)

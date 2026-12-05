@@ -97,7 +97,9 @@ attribution.
 `docs/` records decisions and the verification each surface shipped
 with — contrast ratios, pixel-diff counts, screenshot metrics. Every
 claim in the docs is traceable to a probe that would catch a
-regression. Start at `color-schemes/` (the origin), then `docs/palette.md`.
+regression. Start at `color-schemes/` (the origin), then
+`docs/theory.md` (the psychology the palette is grounded on) and
+`docs/palette.md`.
 
 ## License
 
