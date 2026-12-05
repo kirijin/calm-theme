@@ -13,8 +13,8 @@ weight too).
 Keep their own repos — this repo links them, it does not vendor them:
 
 - [calmwall](https://github.com/kirijin/calmwall) — palette-coupled calm
-  wallpaper plugin for Plasma 6 (private). Grades any image to sit in
-  harmony with the active Calm Night / Calm Day scheme.
+  wallpaper plugin for Plasma 6. Grades any image to sit in harmony with
+  the active Calm Night / Calm Day scheme.
 - [walltz](https://github.com/kirijin/walltz) / walltz-kde — the
   wallpaper-generation research (blur, color extraction, mood grading)
   the palette theory builds on (public).

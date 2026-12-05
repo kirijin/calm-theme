@@ -1,7 +1,7 @@
 # calmwall — satellite project
 
-Own repo: https://github.com/kirijin/calmwall (private). This repo links
-it as the wallpaper half of the calm family; calmwall is developed
+Own repo: https://github.com/kirijin/calmwall. This repo links it as
+the wallpaper half of the calm family; calmwall is developed
 independently and versioned there (v0.3.0 at time of writing).
 
 ## What it is
