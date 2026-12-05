@@ -67,6 +67,8 @@ plasma/   Desktop theme "calm" — Future-dark geometry + Calm Night
           accent corrections; panel surface and text scheme-independent.
 cursors/  Calm-Cursors — Breeze geometry recolored to the calm palette;
           SVG sources + compiled set, Breeze drop-shadow stripped.
+icons/    Calm — kora-based icon theme, every fill clamped to HSLuv
+          S <= 44 (hue + lightness preserved); follows the active scheme.
 kitty/    calm-night.conf — eye-comfort terminal theme (Nord family,
           WCAG safety net).
 konsole/  CalmNight.colorscheme — terminal scheme, kitty ramp
@@ -90,6 +92,8 @@ plasma/  -> ~/.local/share/plasma/desktoptheme/calm
             (System Settings > Colors & Themes > Global Theme)
 cursors/ -> ~/.icons/Calm-Cursors
             (System Settings > Cursors; kcminputrc cursor theme)
+icons/   -> ~/.local/share/icons/Calm
+            (System Settings > Colors & Themes > Icons)
 kitty/   -> add:  include calm-night.conf   (kitty.conf)
 konsole/ -> ~/.local/share/konsole/CalmNight.colorscheme
             (Profile > Appearance > Color scheme)
@@ -136,6 +140,8 @@ Derived from upstream artwork, so licensing is per-component:
 - `plasma/` + `cursors/` — LGPL-2.0-or-later (Future-dark widget geometry
   and Breeze cursor geometry, recolored; upstream links in the component
   READMEs)
+- `icons/` — GPL-3.0-or-later (kora base by Bikash Das, saturation-
+  clamped; upstream: https://github.com/bikass/kora)
 - `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/`,
   `ghostty/`, `foot/` — MIT (SPDX headers kept where applicable,
   e.g. the theme metadata)

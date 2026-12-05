@@ -9,6 +9,9 @@ color-schemes      done     Calm Night + Calm Day — the origin of the
                             palette.md
 plasma (widgets)   done     Future-dark base, calm colors, v1.1.0
 cursors            done     Breeze geometry, calm palette, SVG sources
+icons              done     kora base, every fill clamped to HSLuv
+                            S <= 44; follows the active scheme; see
+                            docs/icons.md (do-not-normalize rule)
 kitty              done     calm-night.conf include (Nord family + WCAG
                             safety net); selection keeps stock Nord
                             #FFFACD — the one surface with an upstream

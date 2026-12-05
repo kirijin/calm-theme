@@ -1,0 +1,13 @@
+<svg clip-rule="evenodd" fill-rule="evenodd" stroke-linejoin="round" stroke-miterlimit="2" viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+ <g fill-rule="nonzero">
+  <path d="m7.865 34.756h32.27l-5.379 10.757h-21.512l-5.379-10.757z" fill="#A3C68B"/>
+  <path d="m13.244 2.487-5.379 10.757h37.648l-10.757-10.757z" fill="#A3C68B"/>
+  <path d="m34.756 29.378v16.135l10.757-10.757v-5.378z" fill="#709868"/>
+  <path d="m28.303 29.378h17.21l-8.605-8.605h-17.211z" fill="#83aac7"/>
+  <path d="m13.244 2.487-10.757 10.757v21.512l10.757 10.757v-43.026z" fill="#83aac7"/>
+  <g fill="#6E8FAA">
+   <path d="m2.487 34.756h10.757v10.757z"/>
+   <path d="m2.487 13.244h10.757v-10.757z"/>
+  </g>
+ </g>
+</svg>
