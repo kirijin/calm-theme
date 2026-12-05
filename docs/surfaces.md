@@ -16,6 +16,12 @@ kitty              done     calm-night.conf include (Nord family + WCAG
 konsole            done     CalmNight.colorscheme — kitty ramp
                             byte-identical, opaque; ramp colors exempt
                             from editor floors by family rule
+ghostty            done     CalmNight.conf — kitty ramp, spec selection
+                            pair, opacity stays personal config; not
+                            installed here (conformance-verified only)
+foot               done     CalmNight.ini — kitty ramp + native dim0..7
+                            = calm faint variants; not installed here
+                            (conformance-verified only)
 kate / kwrite      done     CalmNight, 6-language rendered proof
 calmwall           satellite own repo, linked in README/calmwall.md
 zathura            not done zathurarc has no palette entries; it uses

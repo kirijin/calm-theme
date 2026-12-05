@@ -13,8 +13,9 @@ there is no single license. Per directory:
   (LGPL-2.0-or-later), recolored via the per-name palette pair map in
   `cursors/reference/breeze-dark-palette.txt`. Distributed under
   LGPL-2.0-or-later.
-- `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/` —
-  original work, MIT. The theme metadata carries its SPDX header.
+- `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/`,
+  `ghostty/`, `foot/` — original work, MIT. The theme metadata carries
+  its SPDX header.
 
 Full license texts:
 

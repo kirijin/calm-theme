@@ -71,6 +71,10 @@ kitty/    calm-night.conf — eye-comfort terminal theme (Nord family,
           WCAG safety net).
 konsole/  CalmNight.colorscheme — terminal scheme, kitty ramp
           byte-identical, opaque for floor guarantees.
+ghostty/  CalmNight.conf — ghostty theme, kitty ramp byte-identical,
+          spec selection pair; opacity stays personal config.
+foot/     CalmNight.ini — foot theme incl. native dim0..7 mapped to
+          the calm faint variants.
 kate/     CalmNight — Kate/KWrite 26 (KSyntaxHighlighting) theme +
           multi-language samples + rendered previews.
 tools/    wcag_contrast_solver.py — palette/theme WCAG verifier.
@@ -89,6 +93,9 @@ cursors/ -> ~/.icons/Calm-Cursors
 kitty/   -> add:  include calm-night.conf   (kitty.conf)
 konsole/ -> ~/.local/share/konsole/CalmNight.colorscheme
             (Profile > Appearance > Color scheme)
+ghostty/ -> ~/.config/ghostty/themes/CalmNight.conf, then
+            theme = CalmNight   (ghostty config)
+foot/    -> ~/.config/foot/CalmNight.ini, then [include] it in foot.ini
 kate/    -> ~/.local/share/org.kde.syntax-highlighting/themes/CalmNight.theme
             (Kate/KWrite Settings > Fonts & Colors > Color Scheme)
 ```
@@ -129,5 +136,6 @@ Derived from upstream artwork, so licensing is per-component:
 - `plasma/` + `cursors/` — LGPL-2.0-or-later (Future-dark widget geometry
   and Breeze cursor geometry, recolored; upstream links in the component
   READMEs)
-- `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/` —
-  MIT (SPDX headers kept where applicable, e.g. the theme metadata)
+- `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/`,
+  `ghostty/`, `foot/` — MIT (SPDX headers kept where applicable,
+  e.g. the theme metadata)
