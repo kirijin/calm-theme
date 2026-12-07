@@ -22,30 +22,22 @@ Keep their own repos — this repo links them, it does not vendor them:
 ## Core palette
 
 Two poles, one hue family (H ~240-250 grey-blue) so the day/night flip
-keeps hue memory. Seeds come from the color scheme files; derived values
-are hue-preserving lightness lifts that hit the WCAG floors.
+keeps hue memory. Seeds come from the color scheme files
+(`color-schemes/CalmNight.colors`, `color-schemes/CalmDay.colors`);
+derived editor values are hue-preserving lightness lifts that hit the
+WCAG floors. The boards below are rendered by
+`tools/render_palette_cards.py`, which re-parses the scheme files and
+fails if any swatch drifts from them.
 
-```
-NIGHT pole (dark) — surface seeds:
-family    hex       semantic role                       WCAG
-bg        #2E3440   window / editor / terminal bg
-fg        #D8DEE9   foreground text                       9.25
-slate     #A9B4C4   operators                              5.95
-comment   #6E7C90   comments (italic)                      4.50
-doc       #7FA2AE   documentation (italic)                 4.57
-rose      #C87D85   negative / keywords / control flow     5.02
-sage      #8CA379   positive / strings / chars             4.54
-teal      #7DA2AD   focus / functions / accents            5.02
-gold      #C78673   neutral / numbers / constants          4.52
-link      #85A0BA   links / variables / attributes         5.80
-visited   #7488A4   types / preprocessor                   4.52
-inactive  #929DAF   secondary text, comment vars           4.56
+![Calm Night core palette](docs/assets/palettes/calm-night.png)
 
-DAY pole (light "paper") — chrome seeds:
-window bg #E2E7EF, view bg #ECEFF4, button bg #F0F3F8 (no pure white)
-fg #2E3440, accent #526880, semantics rose #A04F58 / gold #866446 /
-sage #577049, sidebar keeps night tokens (Complementary group)
-```
+Ratio tags vs bg #2E3440 (WCAG). A dagger marks an editor-lift ratio:
+the kate theme raises that token (hue + saturation kept, lightness
+only); the raw seed ratios are listed under the board.
+
+![Calm Day core palette](docs/assets/palettes/calm-day.png)
+
+No pure white; the sidebar keeps the night tokens (Complementary group).
 
 Readability floors (enforced by `tools/wcag_contrast_solver.py`, not by
 taste):
@@ -80,6 +72,8 @@ foot/     CalmNight.ini — foot theme incl. native dim0..7 mapped to
 kate/     CalmNight — Kate/KWrite 26 (KSyntaxHighlighting) theme +
           multi-language samples + rendered previews.
 tools/    wcag_contrast_solver.py — palette/theme WCAG verifier.
+          render_palette_cards.py — the palette boards in this README
+          (self-verifying: re-parses the scheme files, fails on drift).
 docs/     Research notes per surface: decisions, verification, metrics.
 ```
 

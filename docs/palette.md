@@ -8,20 +8,12 @@ night pole.
 
 ## Two poles
 
-```
-NIGHT (dark)                    DAY (light, "paper")
-fg   #D8DEE9  (S33.3)           fg   #2E3440
-bg   #2E3440  window/view       bg   #E2E7EF window / #ECEFF4 view,
-                                      #F0F3F8 button — no pure white
-accent #7DA2AD (+ dark text)    accent #526880 (+ light text #F4F6F9)
-link #85A0BA / visited #7488A4  link #526880 (deep)
-semantics (same hue family, H~240-250):
-  rose  #C87D85  negative         #A04F58
-  gold  #C78673  neutral          #866446
-  sage  #8CA379  positive         #577049
-inactive #929DAF                  #5E677A
-alt bg  #292E39                   #D6DCE7
-```
+Palette boards (rendered from the scheme seeds by
+`../tools/render_palette_cards.py`):
+
+![Calm Night pole — dark](assets/palettes/calm-night.png)
+
+![Calm Day pole — light](assets/palettes/calm-day.png)
 
 Design rule: same hue family so the day/night flip keeps hue memory —
 the room changes light, not identity. Calm Day's complementary/sidebar
