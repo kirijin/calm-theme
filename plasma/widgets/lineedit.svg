@@ -627,19 +627,19 @@
        inkscape:connector-curvature="0" />
   </g>
   <path
-     style="fill:currentColor;fill-opacity:1;stroke-width:0.8660242"
+     style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:0.8660242"
      inkscape:connector-curvature="0"
      d="M 51.00003,-5.999886 V 30.000036 H 99.00005 V -5.999886 Z"
-     class="ColorScheme-ViewBackground"
+     class="ColorScheme-Highlight"
      id="base-center" />
   <g
      transform="translate(-140.13999,-836.85996)"
      id="base-topleft"
      style="opacity:1">
     <path
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.25001156"
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.25001156"
        d="m 190.14,824.85996 c -2.77002,0 -5.00004,2.23002 -5.00004,5.00004 H 190.14 Z"
-       class="ColorScheme-ViewBackground" id="path5201-0"
+       id="path5201-0"
        inkscape:connector-curvature="0" />
     <path
        inkscape:connector-curvature="0"
@@ -659,11 +659,11 @@
      id="base-top"
      style="opacity:1">
     <path
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.11804199"
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.11804199"
        inkscape:connector-curvature="0"
        id="path13-26-0"
        d="M 190.14,824.85993 V 829.86 h 131 v -5.00007 z"
-       class="ColorScheme-ViewBackground" />
+       class="ColorScheme-Highlight" />
     <path
        class="ColorScheme-Highlight"
        d="M 190.14,823.85997 V 825.86 h 131 v -2.00003 z"
@@ -683,9 +683,9 @@
      transform="matrix(-0.99999999,0,0,0.99999999,290.14001,-836.85997)">
     <path
        inkscape:connector-curvature="0"
-       class="ColorScheme-ViewBackground" id="path1691-2"
+       id="path1691-2"
        d="m 190.14,824.85998 c -2.77001,0 -5.00002,2.23001 -5.00002,5.00002 H 190.14 Z"
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.25000465" />
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.25000465" />
     <path
        id="path1693-3"
        transform="translate(81.139996,758.86)"
@@ -704,11 +704,11 @@
      id="base-left"
      transform="matrix(0,-0.27480905,0.99999999,0,-779.85996,82.252215)">
     <path
-       class="ColorScheme-ViewBackground"
+       class="ColorScheme-Highlight"
        d="M 190.14,824.85994 V 829.86 h 131 v -5.00006 z"
        id="path1675-1"
        inkscape:connector-curvature="0"
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.11804068" />
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.11804068" />
     <path
        style="color:#7DA2AD;opacity:1;fill:none;stroke-width:0.70711237"
        inkscape:connector-curvature="0"
@@ -727,11 +727,11 @@
      id="base-right"
      transform="matrix(0,0.27480899,-0.99999999,0,929.86,-58.25213)">
     <path
-       class="ColorScheme-ViewBackground"
+       class="ColorScheme-Highlight"
        d="M 190.14,824.85994 V 829.86 h 131 v -5.00006 z"
        id="path1683-9"
        inkscape:connector-curvature="0"
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.11804068" />
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.11804068" />
     <path
        style="color:#7DA2AD;opacity:1;fill:none;stroke-width:0.70711237"
        inkscape:connector-curvature="0"
@@ -750,11 +750,11 @@
      id="base-bottom"
      transform="matrix(0.3664122,0,0,-0.99999999,-18.669618,860.85999)">
     <path
-       class="ColorScheme-ViewBackground"
+       class="ColorScheme-Highlight"
        d="m 190.14,824.86 v 5 h 131 v -5 z"
        id="path1657-3"
        inkscape:connector-curvature="0"
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.11803436" />
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.11803436" />
     <path
        style="color:#7DA2AD;opacity:1;fill:none;stroke-width:0.70711237"
        inkscape:connector-curvature="0"
@@ -774,9 +774,9 @@
      transform="matrix(0.99999999,0,0,-0.99999999,-140.13999,860.85999)">
     <path
        inkscape:connector-curvature="0"
-       class="ColorScheme-ViewBackground" id="path1665-1"
+       id="path1665-1"
        d="m 190.14,824.86 c -2.77,0 -5,2.23 -5,5 h 5 z"
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.25000155" />
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.25000155" />
     <path
        id="path1667-5"
        transform="translate(81.139996,758.86)"
@@ -784,7 +784,7 @@
        style="color:#7DA2AD;opacity:1;fill:none;stroke-width:1.5"
        inkscape:connector-curvature="0" />
     <path
-       class="ColorScheme-ViewBackground" id="path1669-4"
+       id="path1669-4"
        transform="translate(81.139996,758.86)"
        d="m 109,66 c -2.77,0 -5,2.23 -5,5 h 2 c 0,-1.662 1.338,-3 3,-3 z"
        style="color:#7DA2AD;opacity:1;fill:none;fill-opacity:1;stroke-width:1.25"
@@ -798,7 +798,7 @@
        inkscape:connector-curvature="0"
        id="path1647-0"
        d="m 190.14,824.86 c -2.77,0 -5,2.23 -5,5 h 5 z"
-       style="fill:currentColor;fill-opacity:1;stroke-width:1.25000143" />
+       style="color:#7DA2AD;opacity:0.06;fill:#000000;stroke-width:1.25000143" />
     <path
        id="path1649-6"
        transform="translate(81.139996,758.86)"
