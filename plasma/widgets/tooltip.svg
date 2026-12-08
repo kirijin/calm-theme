@@ -696,44 +696,44 @@
        height="32"
        width="6"
        id="rect4152"
-       style="color:#eff0f1;opacity:0.5;fill:#141414;fill-opacity:0.98717189;stroke:none"
+       style="fill:currentColor;fill-opacity:0.9;stroke:none"
        transform="matrix(0,-1,-1,0,0,0)"
-       class="ColorScheme-Background" />
+       class="ColorScheme-ViewBackground" />
   </g>
   <g
      id="topleft"
      transform="translate(19,-904.36219)">
     <path
-       style="opacity:0.5;fill:#141414;fill-opacity:0.98717189;stroke:none;stroke-width:2"
+       style="fill:currentColor;fill-opacity:0.9;stroke:none;stroke-width:2"
        d="M 38 6 C 34.676 6 32 8.676 32 12 L 32 18 L 44 18 L 44 6 L 38 6 z "
        transform="translate(-19,904.36219)"
-       id="rect4159" />
+       class="ColorScheme-ViewBackground" id="rect4159" />
   </g>
   <g
      id="bottom"
      transform="matrix(0.62500095,0,0,2.0000038,32.124961,-1858.728)">
     <rect
        transform="rotate(90)"
-       style="color:#eff0f1;opacity:0.5;fill:#141414;fill-opacity:0.98717189;stroke:none"
+       style="fill:currentColor;fill-opacity:0.9;stroke:none"
        id="rect4148"
        width="6"
        height="32"
        x="948.36218"
        y="-50.999985"
-       class="ColorScheme-Background" />
+       class="ColorScheme-ViewBackground" />
   </g>
   <g
      id="left"
      transform="matrix(1.9999994,0,0,0.62499857,6.0000031,-554.72504)">
     <rect
        transform="scale(-1,1)"
-       style="color:#eff0f1;opacity:0.5;fill:#141414;fill-opacity:0.98717189;stroke:none"
+       style="fill:currentColor;fill-opacity:0.9;stroke:none"
        id="rect4144"
        width="5.9999995"
        height="32"
        x="-19.000004"
        y="916.36218"
-       class="ColorScheme-Background" />
+       class="ColorScheme-ViewBackground" />
   </g>
   <g
      id="right"
@@ -744,8 +744,8 @@
        height="32"
        width="5.9999995"
        id="rect4140"
-       style="color:#eff0f1;opacity:0.5;fill:#141414;fill-opacity:0.98717189;stroke:none"
-       class="ColorScheme-Background" />
+       style="fill:currentColor;fill-opacity:0.9;stroke:none"
+       class="ColorScheme-ViewBackground" />
   </g>
   <rect
      class="ColorScheme-Background"
@@ -754,7 +754,7 @@
      height="19.999992"
      width="19.999992"
      id="center"
-     style="color:#eff0f1;opacity:0.5;fill:#141414;fill-opacity:0.98717189;stroke:none;stroke-width:0.62499976" />
+     style="fill:currentColor;fill-opacity:0.9;stroke:none;stroke-width:0.62499976" />
   <rect
      style="fill:#ff00ff;fill-opacity:1;stroke:none;stroke-width:0.99999601"
      id="hint-top-margin"
@@ -885,7 +885,7 @@
      height="19.999992"
      x="45"
      y="68.865517"
-     class="ColorScheme-Background" />
+     class="ColorScheme-ViewBackground" />
   <use
      x="0"
      y="0"
