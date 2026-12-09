@@ -71,6 +71,8 @@ foot/     CalmNight.ini — foot theme incl. native dim0..7 mapped to
           the calm faint variants.
 kate/     CalmNight — Kate/KWrite 26 (KSyntaxHighlighting) theme +
           multi-language samples + rendered previews.
+hermes/   calm-night.yaml — Hermes Agent skin (CLI/TUI/desktop in one
+          YAML), all text pairs >= 4.5:1 WCAG.
 tools/    wcag_contrast_solver.py — palette/theme WCAG verifier.
           render_palette_cards.py — the palette boards in this README
           (self-verifying: re-parses the scheme files, fails on drift).
@@ -96,6 +98,8 @@ ghostty/ -> ~/.config/ghostty/themes/CalmNight.conf, then
 foot/    -> ~/.config/foot/CalmNight.ini, then [include] it in foot.ini
 kate/    -> ~/.local/share/org.kde.syntax-highlighting/themes/CalmNight.theme
             (Kate/KWrite Settings > Fonts & Colors > Color Scheme)
+hermes/  -> ~/.hermes/skins/calm-night.yaml, then
+            hermes config set display.skin calm-night
 ```
 
 Component READMEs carry the per-surface details and upstream
@@ -137,5 +141,5 @@ Derived from upstream artwork, so licensing is per-component:
 - `icons/` — GPL-3.0-or-later (kora base by Bikash Das, saturation-
   clamped; upstream: https://github.com/bikass/kora)
 - `color-schemes/`, `kate/`, `tools/`, `docs/`, `kitty/`, `konsole/`,
-  `ghostty/`, `foot/` — MIT (SPDX headers kept where applicable,
+  `ghostty/`, `foot/`, `hermes/` — MIT (SPDX headers kept where applicable,
   e.g. the theme metadata)

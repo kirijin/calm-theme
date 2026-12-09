@@ -1,0 +1,45 @@
+# Calm Night Hermes skin — palette sourced from ~/src/calm-theme
+# (color-schemes/CalmNight.colors + kate/CalmNight.theme).
+# All text pairs audited >= 4.5:1 WCAG against #2E3440.
+
+name: calm-night
+description: Calm Night — frost-blue accents on polar-night grey-blue
+
+colors:
+  # Base surface (CalmNight.colors [Colors:Window] BackgroundNormal)
+  background: "#2E3440"
+
+  # Brand accent — ForegroundActive frost blue
+  ui_accent: "#7DA2AD"
+  banner_accent: "#7DA2AD"
+
+  # Text hierarchy
+  banner_title: "#90B7C2"   # headings / primary (Function, brightened frost)
+  banner_text: "#D8DEE9"    # body foreground (ForegroundNormal)
+  ui_text: "#D8DEE9"
+  banner_dim: "#929DAF"     # muted / secondary (ForegroundInactive)
+  banner_border: "#3B4252"
+  ui_border: "#3B4252"
+
+  # Semantic status (ForegroundPositive/Neutral/Negative, brightened to AA)
+  ui_ok: "#8CA379"
+  ui_warn: "#C98F74"
+  ui_error: "#E37E89"
+
+  # CLI / TUI chrome
+  prompt: "#D8DEE9"
+  input_rule: "#7DA2AD"
+  response_border: "#4C566A"
+  status_bar_bg: "#262B35"  # deepest surface ([Colors:Tooltip] BackgroundAlternate)
+  status_bar_text: "#D8DEE9"
+  status_bar_good: "#8CA379"
+  status_bar_warn: "#C98F74"
+  status_bar_critical: "#E37E89"
+  session_label: "#7DA2AD"
+  session_border: "#3B4252"
+
+  # Code syntax (kate/CalmNight.theme text-styles)
+  syntax_string: "#8CA379"   # Char / string greens
+  syntax_number: "#CA8D7B"   # warm sand numbers
+  syntax_keyword: "#D2949A"  # Keyword / ControlFlow
+  syntax_comment: "#8C9DB4"  # muted comments
