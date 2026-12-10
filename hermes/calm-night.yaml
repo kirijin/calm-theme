@@ -26,6 +26,13 @@ colors:
   ui_warn: "#C98F74"
   ui_error: "#E37E89"
 
+  # Diff (line bg = border tone #3B4252 hue-rotated, same S/L; word fg =
+  # ForegroundPositive/Negative lifted toward white until >= 4.5:1 on the bg)
+  diff_added: "#43523B"
+  diff_removed: "#523B3F"
+  diff_added_word: "#B4C3A8"
+  diff_removed_word: "#E8979F"
+
   # CLI / TUI chrome
   prompt: "#D8DEE9"
   input_rule: "#7DA2AD"
