@@ -26,10 +26,11 @@ colors:
   ui_warn: "#C98F74"
   ui_error: "#E37E89"
 
-  # Diff (line bg = border tone #3B4252 hue-rotated, same S/L; word fg =
+  # Diff (line bg = polar-night luminance tinted with the family seed hue:
+  # green seed #8CA379 h93 -> h98, red seed #E37E89 h353 -> h346; word fg =
   # ForegroundPositive/Negative lifted toward white until >= 4.5:1 on the bg)
-  diff_added: "#43523B"
-  diff_removed: "#523B3F"
+  diff_added: "#394A2F"
+  diff_removed: "#4E3138"
   diff_added_word: "#B4C3A8"
   diff_removed_word: "#E8979F"
 
